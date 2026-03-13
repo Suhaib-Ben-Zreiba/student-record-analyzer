@@ -1,0 +1,7 @@
+101,Ali,85
+102,Sara,92
+103,Omar,78
+bad,line
+104,Lina,88
+105,Yousef,91
+106,Maryam,83

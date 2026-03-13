@@ -1,0 +1,6 @@
+cat > .gitignore << 'EOF'
+analyzer
+analyzer.exe
+*.o
+cleaned_data.txt
+EOF
